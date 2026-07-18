@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Dashboard - EstateVista</title>
+  <meta name="description" content="View saved favorite properties, visit bookings, and inquiry status in your customer portal.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">🏢 EstateVista</a>
+      <ul class="nav-links"></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="section-title">
+      <div>
+        <h2>Welcome, <span id="dashboard-user-name" style="color:var(--primary);">Customer</span></h2>
+        <p style="font-size:0.9rem; color:var(--text-muted); font-weight:normal; margin-top:0.2rem;">Manage your saved properties, scheduled visits, and inquiries.</p>
+      </div>
+    </div>
+
+    <!-- Saved Properties / Wishlist -->
+    <h3 style="font-size: 1.3rem; margin-bottom: 1rem;">Saved Wishlist Properties</h3>
+    <div id="saved-properties-grid" class="grid" style="margin-bottom: 3rem;">
+      <!-- Dynamic Wishlist Cards -->
+    </div>
+
+    <!-- Scheduled Visit Bookings Table -->
+    <h3 style="font-size: 1.3rem; margin-bottom: 1rem;">Your Property Visit Bookings</h3>
+    <div class="table-responsive" style="margin-bottom: 3rem;">
+      <table>
+        <thead>
+          <tr>
+            <th>Booking ID</th>
+            <th>Property Title</th>
+            <th>Visit Date & Time</th>
+            <th>Assigned Agent</th>
+            <th>Booking Status</th>
+          </tr>
+        </thead>
+        <tbody id="customer-bookings">
+          <!-- Dynamic Bookings -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Inquiry History Table -->
+    <h3 style="font-size: 1.3rem; margin-bottom: 1rem;">Submitted Inquiries</h3>
+    <div class="table-responsive">
+      <table>
+        <thead>
+          <tr>
+            <th>Inquiry ID</th>
+            <th>Property Title</th>
+            <th>Message</th>
+            <th>Date</th>
+            <th>Response Status</th>
+          </tr>
+        </thead>
+        <tbody id="customer-inquiries">
+          <!-- Dynamic Inquiries -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EstateVista Real Estate Property Portal.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

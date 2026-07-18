@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EstateVista - Real Estate Property Portal</title>
+  <meta name="description" content="Search, buy, rent, and manage premium residential and commercial real estate properties across major cities.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        🏢 EstateVista
+      </a>
+      <ul class="nav-links">
+        <!-- Dynamically rendered by script.js -->
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Find Your Dream Property</h1>
+    <p>Discover luxury apartments, spacious villas, commercial office spaces, and investment plots with verified listings.</p>
+
+    <!-- Global Search Component -->
+    <div class="search-bar-container">
+      <form class="search-form" onsubmit="handleSearch(event)">
+        <div class="form-group">
+          <label for="search-location">Location / City</label>
+          <input type="text" id="search-location" class="form-control" placeholder="e.g. Bangalore, Mumbai, Hyderabad">
+        </div>
+        <div class="form-group">
+          <label for="search-type">Property Type</label>
+          <select id="search-type" class="form-control">
+            <option value="">All Types</option>
+            <option value="Apartment">Apartment</option>
+            <option value="Villa">Villa</option>
+            <option value="Independent House">Independent House</option>
+            <option value="Commercial">Commercial</option>
+            <option value="Plot">Plot</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="search-price">Max Price (₹)</label>
+          <input type="number" id="search-price" class="form-control" placeholder="e.g. 10000000">
+        </div>
+        <button type="submit" class="btn btn-primary">Search Properties</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Featured Properties Section -->
+  <main class="container">
+    <div class="section-title">
+      <h2>Featured Listings</h2>
+      <a href="properties.html" class="btn btn-outline btn-sm">View All Properties →</a>
+    </div>
+
+    <div id="featured-properties-grid" class="grid">
+      <!-- Property cards rendered dynamically by script.js -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container" style="padding: 0;">
+      <p>&copy; 2026 EstateVista Real Estate Property Portal. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

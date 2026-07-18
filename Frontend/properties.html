@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Listings - EstateVista</title>
+  <meta name="description" content="Browse available apartments, villas, independent houses, commercial spaces, and plots with advanced filters.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">🏢 EstateVista</a>
+      <ul class="nav-links"></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="section-title">
+      <div>
+        <h2>Explore Properties</h2>
+        <p id="properties-count" style="font-size:0.95rem; color:var(--text-muted); font-weight:normal; margin-top:0.2rem;">Loading listings...</p>
+      </div>
+    </div>
+
+    <!-- Filter Control Panel -->
+    <div class="search-bar-container" style="margin-bottom: 2.5rem;">
+      <form class="search-form" onsubmit="event.preventDefault(); applyPropertiesFilter(document.getElementById('filter-location').value.toLowerCase(), document.getElementById('filter-type').value, document.getElementById('filter-price').value)">
+        <div class="form-group">
+          <label for="filter-location">Search Location / Title</label>
+          <input type="text" id="filter-location" class="form-control" placeholder="e.g. Bangalore">
+        </div>
+        <div class="form-group">
+          <label for="filter-type">Property Type</label>
+          <select id="filter-type" class="form-control">
+            <option value="">All Types</option>
+            <option value="Apartment">Apartment</option>
+            <option value="Villa">Villa</option>
+            <option value="Independent House">Independent House</option>
+            <option value="Commercial">Commercial</option>
+            <option value="Plot">Plot</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="filter-price">Max Budget (₹)</label>
+          <input type="number" id="filter-price" class="form-control" placeholder="Max Price">
+        </div>
+        <button type="submit" class="btn btn-primary">Apply Filters</button>
+      </form>
+    </div>
+
+    <!-- Property Listings Grid -->
+    <div id="properties-grid" class="grid">
+      <!-- Cards injected dynamically by script.js -->
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EstateVista Real Estate Property Portal.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

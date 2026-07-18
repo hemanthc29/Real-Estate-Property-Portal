@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Login - EstateVista</title>
+  <meta name="description" content="Sign in to your EstateVista account to view saved properties, visits, and inquiries.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">🏢 EstateVista</a>
+      <ul class="nav-links"></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="auth-container">
+      <div class="auth-header">
+        <h2>Customer Sign In</h2>
+        <p style="color:var(--text-muted); font-size:0.9rem; margin-top:0.4rem;">Access your dashboard and manage inquiries</p>
+      </div>
+
+      <form id="login-form">
+        <div class="form-group" style="margin-bottom: 1.2rem;">
+          <label for="login-email">Email Address</label>
+          <input type="email" id="login-email" class="form-control" placeholder="e.g. rahul@gmail.com" required value="rahul@gmail.com">
+        </div>
+        <div class="form-group" style="margin-bottom: 1.8rem;">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" class="form-control" placeholder="Enter your password" required value="rahul123">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In</button>
+      </form>
+
+      <div style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-muted);">
+        Don't have an account? <a href="register.html" style="color: var(--primary); text-decoration: none; font-weight:600;">Register here</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EstateVista Real Estate Property Portal.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

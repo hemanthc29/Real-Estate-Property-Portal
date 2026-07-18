@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule Property Visit - EstateVista</title>
+  <meta name="description" content="Book an in-person or virtual property tour with our expert real estate agents.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">🏢 EstateVista</a>
+      <ul class="nav-links"></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="section-title">
+      <h2>Schedule Property Visit</h2>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem;">
+      <!-- Booking Form -->
+      <div class="detail-card">
+        <h3 style="margin-bottom: 1.5rem;">Visit Booking Form</h3>
+        <form id="booking-form" onsubmit="handleBookingSubmit(event)">
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="booking-customer-name">Customer Name</label>
+            <input type="text" id="booking-customer-name" class="form-control" placeholder="Rahul Sharma" required value="Rahul Sharma">
+          </div>
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="booking-property-title">Property Title</label>
+            <input type="text" id="booking-property-title" class="form-control" placeholder="Luxury 3BHK Apartment" required>
+          </div>
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="booking-visit-date">Visit Date</label>
+            <input type="date" id="booking-visit-date" class="form-control" required value="2026-08-20">
+          </div>
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="booking-visit-time">Visit Time</label>
+            <input type="time" id="booking-visit-time" class="form-control" required value="11:00">
+          </div>
+          <div class="form-group" style="margin-bottom: 1.5rem;">
+            <label for="booking-agent-name">Assigned Agent</label>
+            <select id="booking-agent-name" class="form-control">
+              <option value="Anil Kumar">Anil Kumar (Residential Specialist)</option>
+              <option value="Sneha Reddy">Sneha Reddy (Luxury Specialist)</option>
+              <option value="Vikram Malhotra">Vikram Malhotra (Commercial Specialist)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Booking</button>
+        </form>
+      </div>
+
+      <!-- Bookings List -->
+      <div>
+        <h3 style="margin-bottom: 1.5rem;">Scheduled Property Visits</h3>
+        <div id="bookings-list">
+          <!-- Dynamic Bookings -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EstateVista Real Estate Property Portal.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

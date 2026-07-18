@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Registration - EstateVista</title>
+  <meta name="description" content="Create a customer account on EstateVista to explore properties and book property visits.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="brand">🏢 EstateVista</a>
+      <ul class="nav-links"></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="auth-container" style="max-width: 520px;">
+      <div class="auth-header">
+        <h2>Create Customer Account</h2>
+        <p style="color:var(--text-muted); font-size:0.9rem; margin-top:0.4rem;">Register to buy, rent, and schedule visits</p>
+      </div>
+
+      <form id="register-form">
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="reg-id">Customer ID</label>
+          <input type="number" id="reg-id" class="form-control" placeholder="104" value="104" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="reg-name">Full Name</label>
+          <input type="text" id="reg-name" class="form-control" placeholder="e.g. Vikramaditya Singh" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="reg-email">Email Address</label>
+          <input type="email" id="reg-email" class="form-control" placeholder="e.g. vikram@gmail.com" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="reg-phone">Phone Number</label>
+          <input type="tel" id="reg-phone" class="form-control" placeholder="e.g. 9876543210" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="reg-city">City</label>
+          <input type="text" id="reg-city" class="form-control" placeholder="e.g. Hyderabad" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 1.5rem;">
+          <label for="reg-password">Password</label>
+          <input type="password" id="reg-password" class="form-control" placeholder="Create a strong password" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+      </form>
+
+      <div style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-muted);">
+        Already have an account? <a href="login.html" style="color: var(--primary); text-decoration: none; font-weight:600;">Sign in here</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EstateVista Real Estate Property Portal.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
